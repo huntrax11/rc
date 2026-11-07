@@ -19,9 +19,7 @@
       "Read(**/.pypirc)",
       "Edit(**/.env{,.local,.dev,.prod})",
       "Edit(**/secrets/**)",
-      "Edit(**/.ssh/**)",
-      "Bash(*git*push*--force*)",
-      "Bash(*git*push*-f*)"
+      "Edit(**/.ssh/**)"
     ],
     "defaultMode": "auto"
   },
@@ -34,6 +32,14 @@
           {
             "type": "command",
             "command": "~/.claude/hooks/block-terraform-destroy.sh"
+          },
+          {
+            "type": "command",
+            "command": "~/.claude/hooks/block-git-force-push.sh"
+          },
+          {
+            "type": "command",
+            "command": "~/.claude/hooks/block-kubectl-secret-read.sh"
           }
         ]
       },
