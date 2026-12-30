@@ -71,7 +71,7 @@ if [ -n "$(is_secret_read "$COMMAND")" ]; then
     hookSpecificOutput: {
       hookEventName: "PreToolUse",
       permissionDecision: "deny",
-      permissionDecisionReason: "🚨 [System Block] Reading Kubernetes Secret values is prohibited by a system hook. Hand the command to the user instead."
+      permissionDecisionReason: "🚨 [System Block] Reading Kubernetes Secret values: do not do it yourself. If it is needed, ask the user to do it."
     }
   }'
 fi

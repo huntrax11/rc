@@ -30,7 +30,7 @@ if [ -n "$(is_force_push "$COMMAND")" ]; then
     hookSpecificOutput: {
       hookEventName: "PreToolUse",
       permissionDecision: "deny",
-      permissionDecisionReason: "🚨 [System Block] git force push is prohibited by a system hook."
+      permissionDecisionReason: "🚨 [System Block] git force push: do not run it yourself. If it is needed, ask the user to run it."
     }
   }'
 fi
